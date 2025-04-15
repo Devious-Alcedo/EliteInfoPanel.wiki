@@ -3,13 +3,13 @@ Here's the documentation in plain markdown format:
 # Elite Info Panel Documentation
 
 ## Table of Contents
-- [[Overview](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#overview)](#overview)
-- [[Project Structure](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#project-structure)](#project-structure)
-- [[Core Components](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#core-components)](#core-components)
-- [[Data Flow](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#data-flow)](#data-flow)
-- [[User Interface](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#user-interface)](#user-interface)
-- [[Key Features](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#key-features)](#key-features)
-- [[Technical Implementation](https://claude.ai/chat/8fd57b50-7916-4539-818d-6dddc59ac936#technical-implementation)](#technical-implementation)
+- [Overview](#overview)
+- [Project Structure](#project-structure)
+- [Core Components](#core-components)
+- [Data Flow](#data-flow)
+- [User Interface](#user-interface)
+- [Key Features](#key-features)
+- [Technical Implementation](#technical-implementation)
 
 ## Overview
 
